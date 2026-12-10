@@ -60,7 +60,7 @@
     <div class="tool-body legal-content">
       <h2>The claim, stated precisely</h2>
       <p>On the 31 tool pages of Praticulus, what you type, paste or upload is not sent anywhere. After the page has loaded, using a tool triggers no request, except for two kinds that carry nothing you entered: a library file the tool fetches from <code>praticulus.com</code> the first time you use it, and the tab icon your browser fetches again when a tool writes its state into the address bar.</p>
-      <p>We do not claim &ldquo;zero requests&rdquo;. Loading a page fetches its own HTML, CSS, JavaScript, fonts and icons, all from <code>praticulus.com</code>. Every load also appears in our web server&rsquo;s access log (IP address, user-agent, URL), like on any website.</p>
+      <p>We do not claim &ldquo;zero requests&rdquo;. Loading a page fetches its own HTML, CSS, JavaScript, fonts and icons, all from <code>praticulus.com</code>.</p>
 
       <h2>What the automated test does</h2>
       <p>Before every deployment of praticulus.com, our deploy script runs <code>network-guard.mjs</code> on the files about to go live. For each of the 31 tool pages, it:</p>
@@ -125,9 +125,9 @@
       <p>On Windows, in PowerShell, set the variable first with <code>$env:NETWORK_GUARD_CHANNEL="chrome"</code>; <code>msedge</code> works too. The script prints one line per page, in French, and ends with <code>31/31 conformes, 0 en violation, 0 inexploitable(s)</code> (31 of 31 compliant, 0 violations, 0 unchecked). It exits with 0 when every page complies, 1 on a violation, 2 when a page could not be checked. The rules are written at the top of the script, and they are the ones on this page.</p>
 
       <h2>Related</h2>
-      <p>The <a href="/privacy/">privacy policy</a> covers cookies, server logs and fonts. The full source of the site is at <a href="https://github.com/jamalofski/praticulus" target="_blank" rel="noopener">github.com/jamalofski/praticulus</a>, under the MIT license. Found a request this page does not account for? Write to <a href="mailto:contact@praticulus.com">contact@praticulus.com</a>.</p>
+      <p>The <a href="/privacy/">privacy policy</a> covers cookies and fonts. The full source of the site is at <a href="https://github.com/jamalofski/praticulus" target="_blank" rel="noopener">github.com/jamalofski/praticulus</a>, under the MIT license. Found a request this page does not account for? Write to <a href="mailto:contact@praticulus.com">contact@praticulus.com</a>.</p>
 
-      <p class="legal-updated"><em>Last updated: November 4, 2026</em></p>
+      <p class="legal-updated"><em>Last updated: December 10, 2026</em></p>
     </div>
   </main>
 
