@@ -80,6 +80,20 @@
   // cosmétique et le dashboard loge tout client en level 'high' — ce serait du bruit.
   var RESOURCE_URL_ATTR = { SCRIPT: 'src', LINK: 'href' };
 
+  // Un <link> n'est pas toujours une feuille de style. Le préchargement d'une police
+  // (rel=preload as=font) échoue sur chaque page chez un visiteur qui bloque les polices web
+  // (mode Isolement d'Apple, bloqueur de polices) : la page s'affiche avec la police de
+  // secours, rien n'est cassé (#5139 à #5144, 18/12/2026). On ne garde que la feuille de style
+  // et le préchargement d'un script ou d'une feuille de style : un rel=preload as=style que
+  // onload bascule en stylesheet n'a aucune autre balise pour signaler son échec.
+  function linkBreaksPage(el) {
+    var rel = ' ' + String(el.getAttribute('rel') || '').toLowerCase().replace(/\s+/g, ' ') + ' ';
+    if (rel.indexOf(' stylesheet ') !== -1 || rel.indexOf(' modulepreload ') !== -1) return true;
+    if (rel.indexOf(' preload ') === -1) return false;
+    var as = String(el.getAttribute('as') || '').toLowerCase();
+    return as === 'script' || as === 'style';
+  }
+
   window.addEventListener('error', function (e) {
     var el = e.target;
     // Les erreurs JS ciblent window : déjà traitées par le listener ci-dessus.
@@ -87,6 +101,7 @@
 
     var attr = RESOURCE_URL_ATTR[el.tagName];
     if (!attr) return;
+    if (el.tagName === 'LINK' && !linkBreaksPage(el)) return;
 
     // Même règle d'origine que le reste : une ressource tierce qui échoue n'est pas notre bug.
     var url = el[attr] || '';
