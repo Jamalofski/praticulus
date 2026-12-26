@@ -18,7 +18,7 @@
   <meta property="og:image" content="https://praticulus.com/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://praticulus.com/og-image.png">
-  <link rel="stylesheet" href="/css/style.css?v=20261226b">
+  <link rel="stylesheet" href="/css/style.css?v=20261226c">
   <script src="/error-reporter.js?v=20261219a"></script>
   <script type="application/ld+json">
   {
@@ -76,7 +76,7 @@
       <p>The tool pages are also checked automatically before every deployment. What that test covers, what it does not, and how to rerun it: <a href="/network-test/">the Network test</a>.</p>
 
       <h2>Zero third-party origins</h2>
-      <p>Every script, stylesheet, font, and image loaded by Praticulus is served from <code>praticulus.com</code>. No CDN, no Google Fonts, no analytics pixels. The <code>marked</code>, <code>DOMPurify</code>, and <code>Prism</code> libraries used by <a href="/markdown-preview/">Markdown Preview</a> are bundled with the site.</p>
+      <p>Every script, stylesheet, font, and image loaded by Praticulus is served from <code>praticulus.com</code>. No CDN, no Google Fonts, no analytics pixels. The open-source libraries behind some tools are bundled with the site; the <a href="/licenses/">Licenses</a> page lists them.</p>
 
       <h2>No cookies</h2>
       <p>This website does not set any cookies: no first-party, no third-party, no tracking cookies.</p>
@@ -91,7 +91,7 @@
       <p>A lightweight script (<code>error-reporter.js</code>) reports JavaScript errors to our own server using <code>navigator.sendBeacon</code>. The payload contains the error message, the stack trace and the page path (no query string, no URL fragment), and like any request it carries your user-agent. It never contains the data you entered into a tool. The endpoint lives on infrastructure we own; nothing is shared with third parties.</p>
 
       <h2>Open source: audit it yourself</h2>
-      <p>Trust should not rely on what we say. The full source behind Praticulus is public at <a href="https://github.com/jamalofski/praticulus" target="_blank" rel="noopener">github.com/jamalofski/praticulus</a> under the MIT license, so every claim on this page is auditable line by line.</p>
+      <p>Trust should not rely on what we say. The full source behind Praticulus is public at <a href="https://github.com/jamalofski/praticulus" target="_blank" rel="noopener">github.com/jamalofski/praticulus</a>, so every claim on this page is auditable line by line.</p>
 
       <h2>Color picker eyedropper</h2>
       <p>The <a href="/color-picker/">Color Picker</a> exposes a "Pick from screen" button on supported browsers (Chrome, Edge, Opera) that uses the native <a href="https://developer.mozilla.org/en-US/docs/Web/API/EyeDropper" target="_blank" rel="noopener"><code>window.EyeDropper</code></a> API. The browser asks for an explicit permission gesture, reads one pixel locally, and returns its HEX value to the page. No screen capture, no image data, no network call.</p>
@@ -111,7 +111,7 @@
 
   <footer class="footer">
     <div class="container-wide">
-      <p>&copy; 2026 <a href="https://irisdigital.tech/" target="_blank" rel="noopener">Iris Digital</a> &mdash; <a href="/legal/">Legal Notice</a> &middot; <a href="/privacy/">Privacy Policy</a> &middot; <a href="/about/">About</a> &middot; <a href="https://github.com/jamalofski/praticulus" target="_blank" rel="noopener">GitHub</a></p>
+      <p>&copy; 2026 <a href="https://irisdigital.tech/" target="_blank" rel="noopener">Iris Digital</a> &mdash; <a href="/legal/">Legal Notice</a> &middot; <a href="/privacy/">Privacy Policy</a> &middot; <a href="/licenses/">Licenses</a> &middot; <a href="/about/">About</a> &middot; <a href="https://github.com/jamalofski/praticulus" target="_blank" rel="noopener">GitHub</a></p>
       <p class="footer-meta">No tracking &middot; No ads on tool pages</p>
     </div>
   </footer>

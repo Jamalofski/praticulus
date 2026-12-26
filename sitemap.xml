@@ -236,12 +236,18 @@
   </url>
   <url>
     <loc>https://praticulus.com/legal/</loc>
-    <lastmod>2026-05-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://praticulus.com/privacy/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://praticulus.com/licenses/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>

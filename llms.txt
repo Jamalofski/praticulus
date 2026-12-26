@@ -75,12 +75,13 @@ Praticulus provides free browser-based tools for developers and technical users.
 - Zero third-party origins: every script, style, font, and image is served from praticulus.com
 - No cookies, no analytics, no fingerprinting
 - Content language: English
-- License: MIT — source at https://github.com/jamalofski/praticulus
+- Open source: https://github.com/jamalofski/praticulus
 
 ## Trust pages
 - [Privacy policy](https://praticulus.com/privacy/)
 - [Network test: what we check before every deployment, and how to rerun it](https://praticulus.com/network-test/)
 - [Legal notice](https://praticulus.com/legal/)
+- [Licenses: the site, its libraries and its fonts](https://praticulus.com/licenses/)
 - [About](https://praticulus.com/about/)
 
 ## Links

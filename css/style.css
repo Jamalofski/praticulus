@@ -297,3 +297,8 @@ svg.ic{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;strok
 /* View source link (per-tool, discreet) */
 .view-source{display:inline-block;margin-top:1.25rem;font-size:.82rem;color:var(--text-faint);text-decoration:none}
 .view-source:hover{color:var(--primary)}
+/* License texts, folded (/licenses/) */
+.legal-content h3{font-size:1.05rem;margin:1.5rem 0 .35rem}
+.legal-content details{margin-bottom:1rem}
+.legal-content summary{width:fit-content;color:var(--primary);font-size:.9rem;cursor:pointer}
+.legal-content pre{margin-top:.6rem;padding:1rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);font-family:var(--mono);font-size:.78rem;line-height:1.55;color:var(--text-muted);white-space:pre-wrap;overflow-wrap:anywhere}

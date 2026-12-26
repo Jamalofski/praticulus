@@ -24,6 +24,8 @@ js/tools/<tool-slug>.js
 
 Use an existing tool such as `base64/` or `json-formatter/` as a template. Keep the markup, the shared CSS classes, and the privacy posture consistent with the rest of the site. Logic goes in `js/tools/<tool-slug>.js`, never inline: the Content-Security-Policy (`script-src 'self'`) blocks inline scripts and inline event handlers. There is no build step: serve the folder with any static file server and iterate.
 
+If a tool needs a new library, list it in `licenses/index.html` with its license text.
+
 ## Style
 
 - No inline `onclick`; wire events in JavaScript.

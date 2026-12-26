@@ -72,7 +72,7 @@ To report a vulnerability, see [SECURITY.md](SECURITY.md).
 
 ## License
 
-[MIT](LICENSE) © 2026 [Jamal Tantaoui](https://tantaoui.com/)
+[MIT](LICENSE) © 2026 [Jamal Tantaoui](https://tantaoui.com/). The libraries and fonts made by others keep their own licenses, listed on the [Licenses](https://praticulus.com/licenses/) page.
 
 ---
 
