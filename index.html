@@ -19,7 +19,7 @@
   <meta property="og:image" content="https://praticulus.com/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://praticulus.com/og-image.png">
-  <link rel="stylesheet" href="/css/style.css?v=20260923a">
+  <link rel="stylesheet" href="/css/style.css?v=20261226b">
   <script src="/error-reporter.js?v=20261219a"></script>
   <script type="application/ld+json">
   {
@@ -32,11 +32,6 @@
       "@type": "Organization",
       "name": "Iris Digital",
       "url": "https://irisdigital.tech/"
-    },
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "https://praticulus.com/?q={search_term_string}",
-      "query-input": "required name=search_term_string"
     }
   }
   </script>
@@ -63,7 +58,7 @@
 
   <div class="trust-badge" role="note" aria-label="Privacy notice">
     <span class="trust-badge-dot" aria-hidden="true"></span>
-    <span class="trust-badge-text"><strong>100% client-side</strong>: your input never leaves your browser.<a href="/privacy/">Verify</a></span>
+    <span class="trust-badge-text"><strong>100% client-side</strong>: your input never leaves your browser.<a href="/network-test/">Verify</a></span>
   </div>
 
   <main id="main">
@@ -71,7 +66,7 @@
       <div class="wrap">
         <p class="eyebrow">Praticulus · 6 hubs · 31 tools</p>
         <h1>Find the right tool,<br>keep your data to yourself</h1>
-        <p class="lede">Six focused toolboxes for developers and makers. Search any tool, or browse a hub below.</p>
+        <p class="lede">31 free online tools for developers and makers: QR codes, image compression, colors, JSON, regex, hashes and more. Search any tool, or browse below.</p>
         <div class="tool-search">
           <svg class="ic s-ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-search"></use></svg>
           <input type="search" id="q" autocomplete="off" aria-label="Search 31 tools" placeholder="Search 31 tools — “json”, “qr”, “contrast”…">
@@ -94,117 +89,114 @@
     <section class="container-wide" id="browse">
       <div class="browse-head">
         <h2>Browse by hub</h2>
-        <span>Each hub opens its full tool list.</span>
+        <span>Every tool, one click away.</span>
       </div>
       <div class="hub-grid">
-
-        <a href="/color/" class="hub-card">
+        <div class="hub-card">
           <div class="hub-card-head">
-            <span class="cat-badge" aria-hidden="true"><svg class="ic"><use href="/icons.svg?v=20260824a#i-droplet"></use></svg></span>
-            <div>
-              <div class="hub-card-title">Color</div>
-              <div class="hub-card-count">6 tools</div>
-            </div>
+            <span class="cat-badge" aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-droplet"></use></svg></span>
+            <h3 class="hub-card-title"><a href="/color/">Color<svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-arrow"></use></svg></a></h3>
           </div>
           <p class="hub-blurb">Pick, convert, blend and check colors for the web.</p>
-          <div class="peek">
-            <span class="peek-row"><svg class="ic"><use href="/icons.svg?v=20260824a#i-eyedropper"></use></svg> Color Picker</span>
-            <span class="peek-row"><svg class="ic"><use href="/icons.svg?v=20260824a#i-swatch"></use></svg> Color Converter</span>
-            <span class="peek-row"><svg class="ic"><use href="/icons.svg?v=20260824a#i-blend"></use></svg> Color Blender</span>
-          </div>
-          <div class="hub-card-foot"><span>Explore Color</span><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-arrow"></use></svg></div>
-        </a>
-
-        <a href="/converters/" class="hub-card">
+          <ul class="hub-tools">
+            <li><a href="/color-picker/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-eyedropper"></use></svg> Color Picker</a></li>
+            <li><a href="/color-converter/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-swatch"></use></svg> Color Converter</a></li>
+            <li><a href="/color-blender/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-blend"></use></svg> Color Blender</a></li>
+            <li><a href="/palette-generator/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-palette"></use></svg> Palette Generator</a></li>
+            <li><a href="/gradient-generator/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-gradient"></use></svg> CSS Gradient Generator</a></li>
+            <li><a href="/contrast-checker/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-contrast"></use></svg> Contrast Checker</a></li>
+          </ul>
+        </div>
+        <div class="hub-card">
           <div class="hub-card-head">
-            <span class="cat-badge" aria-hidden="true"><svg class="ic"><use href="/icons.svg?v=20260824a#i-swap"></use></svg></span>
-            <div>
-              <div class="hub-card-title">Converters</div>
-              <div class="hub-card-count">6 tools</div>
-            </div>
+            <span class="cat-badge" aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-swap"></use></svg></span>
+            <h3 class="hub-card-title"><a href="/converters/">Converters<svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-arrow"></use></svg></a></h3>
           </div>
           <p class="hub-blurb">Encode and decode between everyday formats.</p>
-          <div class="peek">
-            <span class="peek-row"><svg class="ic"><use href="/icons.svg?v=20260824a#i-image"></use></svg> Image Compressor</span>
-            <span class="peek-row"><svg class="ic"><use href="/icons.svg?v=20260824a#i-clock"></use></svg> Unix Timestamp Converter</span>
-            <span class="peek-row"><svg class="ic"><use href="/icons.svg?v=20260824a#i-link"></use></svg> URL Encoder / Decoder</span>
-          </div>
-          <div class="hub-card-foot"><span>Explore Converters</span><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-arrow"></use></svg></div>
-        </a>
-
-        <a href="/developer/" class="hub-card">
+          <ul class="hub-tools">
+            <li><a href="/image-compressor/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-image"></use></svg> Image Compressor</a></li>
+            <li><a href="/timestamp-converter/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-clock"></use></svg> Unix Timestamp Converter</a></li>
+            <li><a href="/markdown-to-html/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-markdown"></use></svg> Markdown to HTML Converter</a></li>
+            <li><a href="/csv-viewer/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-table"></use></svg> CSV Viewer &amp; Formatter</a></li>
+            <li><a href="/url-encoder/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-link"></use></svg> URL Encoder / Decoder</a></li>
+            <li><a href="/base64/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-binary"></use></svg> Base64 Encoder / Decoder</a></li>
+          </ul>
+        </div>
+        <div class="hub-card">
           <div class="hub-card-head">
-            <span class="cat-badge" aria-hidden="true"><svg class="ic"><use href="/icons.svg?v=20260824a#i-code"></use></svg></span>
-            <div>
-              <div class="hub-card-title">Developer <span class="meta-tag">meta</span></div>
-              <div class="hub-card-count">16 tools</div>
-            </div>
-          </div>
-          <p class="hub-blurb">A curated cross-section for people who ship code.</p>
-          <div class="peek">
-            <span class="peek-row"><svg class="ic"><use href="/icons.svg?v=20260824a#i-timer"></use></svg> Cron Expression Parser</span>
-            <span class="peek-row"><svg class="ic"><use href="/icons.svg?v=20260824a#i-table"></use></svg> CSV Viewer &amp; Formatter</span>
-            <span class="peek-row"><svg class="ic"><use href="/icons.svg?v=20260824a#i-braces"></use></svg> JSON Formatter &amp; Validator</span>
-          </div>
-          <div class="hub-card-foot"><span>Explore Developer</span><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-arrow"></use></svg></div>
-        </a>
-
-        <a href="/generators/" class="hub-card">
-          <div class="hub-card-head">
-            <span class="cat-badge" aria-hidden="true"><svg class="ic"><use href="/icons.svg?v=20260824a#i-spark"></use></svg></span>
-            <div>
-              <div class="hub-card-title">Generators</div>
-              <div class="hub-card-count">4 tools</div>
-            </div>
-          </div>
-          <p class="hub-blurb">Spin up IDs, passwords, codes and placeholder data.</p>
-          <div class="peek">
-            <span class="peek-row"><svg class="ic"><use href="/icons.svg?v=20260824a#i-qr"></use></svg> QR Code Generator</span>
-            <span class="peek-row"><svg class="ic"><use href="/icons.svg?v=20260824a#i-paragraph"></use></svg> Lorem Ipsum Generator</span>
-            <span class="peek-row"><svg class="ic"><use href="/icons.svg?v=20260824a#i-fingerprint"></use></svg> UUID Generator</span>
-          </div>
-          <div class="hub-card-foot"><span>Explore Generators</span><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-arrow"></use></svg></div>
-        </a>
-
-        <a href="/security/" class="hub-card">
-          <div class="hub-card-head">
-            <span class="cat-badge" aria-hidden="true"><svg class="ic"><use href="/icons.svg?v=20260824a#i-shield"></use></svg></span>
-            <div>
-              <div class="hub-card-title">Security</div>
-              <div class="hub-card-count">6 tools</div>
-            </div>
+            <span class="cat-badge" aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-shield"></use></svg></span>
+            <h3 class="hub-card-title"><a href="/security/">Security<svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-arrow"></use></svg></a></h3>
           </div>
           <p class="hub-blurb">Hashing, signing, tokens and secrets, all on-device.</p>
-          <div class="peek">
-            <span class="peek-row"><svg class="ic"><use href="/icons.svg?v=20260824a#i-lock"></use></svg> Password Generator</span>
-            <span class="peek-row"><svg class="ic"><use href="/icons.svg?v=20260824a#i-hash"></use></svg> Hash Generator</span>
-            <span class="peek-row"><svg class="ic"><use href="/icons.svg?v=20260824a#i-signature"></use></svg> HMAC Generator</span>
-          </div>
-          <div class="hub-card-foot"><span>Explore Security</span><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-arrow"></use></svg></div>
-        </a>
-
-        <a href="/text/" class="hub-card">
+          <ul class="hub-tools">
+            <li><a href="/password-generator/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-lock"></use></svg> Password Generator</a></li>
+            <li><a href="/hash-generator/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-hash"></use></svg> Hash Generator</a></li>
+            <li><a href="/hmac-generator/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-signature"></use></svg> HMAC Generator</a></li>
+            <li><a href="/jwt-decoder/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-token"></use></svg> JWT Decoder</a></li>
+            <li><a href="/cert-decoder/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-certificate"></use></svg> Certificate Decoder</a></li>
+            <li><a href="/totp-generator/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-timer"></use></svg> TOTP Generator</a></li>
+          </ul>
+        </div>
+        <div class="hub-card">
           <div class="hub-card-head">
-            <span class="cat-badge" aria-hidden="true"><svg class="ic"><use href="/icons.svg?v=20260824a#i-type"></use></svg></span>
-            <div>
-              <div class="hub-card-title">Text</div>
-              <div class="hub-card-count">8 tools</div>
-            </div>
+            <span class="cat-badge" aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-spark"></use></svg></span>
+            <h3 class="hub-card-title"><a href="/generators/">Generators<svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-arrow"></use></svg></a></h3>
+          </div>
+          <p class="hub-blurb">Spin up IDs, passwords, codes and placeholder data.</p>
+          <ul class="hub-tools">
+            <li><a href="/qr-generator/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-qr"></use></svg> QR Code Generator</a></li>
+            <li><a href="/lorem-ipsum/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-paragraph"></use></svg> Lorem Ipsum Generator</a></li>
+            <li><a href="/password-generator/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-lock"></use></svg> Password Generator</a></li>
+            <li><a href="/uuid-generator/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-fingerprint"></use></svg> UUID Generator</a></li>
+          </ul>
+        </div>
+        <div class="hub-card span-2">
+          <div class="hub-card-head">
+            <span class="cat-badge" aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-type"></use></svg></span>
+            <h3 class="hub-card-title"><a href="/text/">Text<svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-arrow"></use></svg></a></h3>
           </div>
           <p class="hub-blurb">Write, test and transform text and markup.</p>
-          <div class="peek">
-            <span class="peek-row"><svg class="ic"><use href="/icons.svg?v=20260824a#i-markdown"></use></svg> Markdown to HTML</span>
-            <span class="peek-row"><svg class="ic"><use href="/icons.svg?v=20260824a#i-hash"></use></svg> Word Counter</span>
-            <span class="peek-row"><svg class="ic"><use href="/icons.svg?v=20260824a#i-markdown"></use></svg> Markdown Preview</span>
+          <ul class="hub-tools">
+            <li><a href="/lorem-ipsum/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-paragraph"></use></svg> Lorem Ipsum Generator</a></li>
+            <li><a href="/markdown-to-html/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-markdown"></use></svg> Markdown to HTML Converter</a></li>
+            <li><a href="/word-counter/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-hash"></use></svg> Word Counter</a></li>
+            <li><a href="/markdown-preview/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-markdown"></use></svg> Markdown Preview</a></li>
+            <li><a href="/diff-checker/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-diff"></use></svg> Diff Checker</a></li>
+            <li><a href="/xml-formatter/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-code"></use></svg> XML Formatter</a></li>
+            <li><a href="/text-case/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-type"></use></svg> Text Case Converter</a></li>
+            <li><a href="/regex-tester/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-regex"></use></svg> Regex Tester</a></li>
+          </ul>
+        </div>
+        <div class="hub-card span-3">
+          <div class="hub-card-head">
+            <span class="cat-badge" aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-code"></use></svg></span>
+            <h3 class="hub-card-title"><a href="/developer/">Developer<svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-arrow"></use></svg></a></h3>
           </div>
-          <div class="hub-card-foot"><span>Explore Text</span><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-arrow"></use></svg></div>
-        </a>
-
+          <p class="hub-blurb">For people who ship code, including tools from the hubs above.</p>
+          <ul class="hub-tools">
+            <li><a href="/cron-parser/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-timer"></use></svg> Cron Expression Parser</a></li>
+            <li><a href="/timestamp-converter/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-clock"></use></svg> Unix Timestamp Converter</a></li>
+            <li><a href="/csv-viewer/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-table"></use></svg> CSV Viewer &amp; Formatter</a></li>
+            <li><a href="/json-formatter/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-braces"></use></svg> JSON Formatter &amp; Validator</a></li>
+            <li><a href="/markdown-preview/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-markdown"></use></svg> Markdown Preview</a></li>
+            <li><a href="/diff-checker/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-diff"></use></svg> Diff Checker</a></li>
+            <li><a href="/xml-formatter/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-code"></use></svg> XML Formatter</a></li>
+            <li><a href="/sql-formatter/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-database"></use></svg> SQL Formatter</a></li>
+            <li><a href="/hash-generator/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-hash"></use></svg> Hash Generator</a></li>
+            <li><a href="/uuid-generator/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-fingerprint"></use></svg> UUID Generator</a></li>
+            <li><a href="/regex-tester/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-regex"></use></svg> Regex Tester</a></li>
+            <li><a href="/url-encoder/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-link"></use></svg> URL Encoder / Decoder</a></li>
+            <li><a href="/base64/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-binary"></use></svg> Base64 Encoder / Decoder</a></li>
+            <li><a href="/hmac-generator/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-signature"></use></svg> HMAC Generator</a></li>
+            <li><a href="/jwt-decoder/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-token"></use></svg> JWT Decoder</a></li>
+            <li><a href="/yaml-formatter/"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-yaml"></use></svg> YAML Formatter &amp; Validator</a></li>
+          </ul>
+        </div>
       </div>
     </section>
   </main>
 
-  <script src="/js/home.js?v=20260824a"></script>
+  <script src="/js/home.js?v=20261226a"></script>
 
   <section class="faq-section" id="faq" aria-labelledby="faq-title">
     <div class="container-wide">
@@ -256,7 +248,7 @@
   <footer class="footer">
     <div class="container-wide">
       <p>&copy; 2026 <a href="https://irisdigital.tech/" target="_blank" rel="noopener">Iris Digital</a> &mdash; <a href="/legal/">Legal Notice</a> &middot; <a href="/privacy/">Privacy Policy</a> &middot; <a href="/about/">About</a> &middot; <a href="https://github.com/jamalofski/praticulus" target="_blank" rel="noopener">GitHub</a></p>
-      <p class="footer-meta">No tracking &middot; No ads on tool pages &middot; <a href="/privacy/">Affiliate disclosure</a></p>
+      <p class="footer-meta">No tracking &middot; No ads on tool pages</p>
     </div>
   </footer>
 </body>

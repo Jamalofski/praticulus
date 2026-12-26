@@ -52,7 +52,7 @@ Praticulus provides free browser-based tools for developers and technical users.
 - [Base64 Encoder/Decoder (text and files)](https://praticulus.com/base64/)
 - [URL Encoder/Decoder (percent-encoding, Unicode)](https://praticulus.com/url-encoder/)
 - [Unix Timestamp Converter (epoch ↔ date, ISO 8601, timezones)](https://praticulus.com/timestamp-converter/)
-- [Image Compressor (JPEG/PNG/WebP, in-browser, no upload)](https://praticulus.com/image-compressor/)
+- [Image Compressor (JPEG/PNG/WebP, by quality or to a maximum file size, in-browser, no upload)](https://praticulus.com/image-compressor/)
 
 ### [Generators](https://praticulus.com/generators/)
 - [Password Generator](https://praticulus.com/password-generator/)

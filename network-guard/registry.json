@@ -1,5 +1,5 @@
 {
-  "$comment": "Single source of the internal links of praticulus.com. Order of \"tools\" = popularity ranking (master list). title/hubTitle/desc = plain text (escaped when rendered); hubDesc = HTML fragment. Its tools are the pages checked by network-guard.mjs.",
+  "$comment": "Single source of the internal links of praticulus.com. Order of \"tools\" = popularity ranking (master list). title/hubTitle/desc/blurb = plain text (escaped when rendered); hubDesc = HTML fragment. On the home page, each hub card lists every tool of the hub. Its tools are the pages checked by network-guard.mjs.",
   "site": "https://praticulus.com",
   "iconVersion": "20260824a",
   "related": {
@@ -14,7 +14,8 @@
       "label": "Developer",
       "icon": "code",
       "h1": "Developer Tools",
-      "ldName": "Developer Tools"
+      "ldName": "Developer Tools",
+      "blurb": "For people who ship code, including tools from the hubs above."
     },
     {
       "slug": "security",
@@ -22,7 +23,8 @@
       "label": "Security",
       "icon": "shield",
       "h1": "Security Tools",
-      "ldName": "Security Tools"
+      "ldName": "Security Tools",
+      "blurb": "Hashing, signing, tokens and secrets, all on-device."
     },
     {
       "slug": "color",
@@ -30,7 +32,8 @@
       "label": "Color",
       "icon": "droplet",
       "h1": "Color Tools",
-      "ldName": "Color Tools"
+      "ldName": "Color Tools",
+      "blurb": "Pick, convert, blend and check colors for the web."
     },
     {
       "slug": "converters",
@@ -38,7 +41,8 @@
       "label": "Converters",
       "icon": "swap",
       "h1": "Converter Tools",
-      "ldName": "Converter Tools"
+      "ldName": "Converter Tools",
+      "blurb": "Encode and decode between everyday formats."
     },
     {
       "slug": "generators",
@@ -46,7 +50,8 @@
       "label": "Generators",
       "icon": "spark",
       "h1": "Generator Tools",
-      "ldName": "Generator Tools"
+      "ldName": "Generator Tools",
+      "blurb": "Spin up IDs, passwords, codes and placeholder data."
     },
     {
       "slug": "text",
@@ -54,7 +59,8 @@
       "label": "Text",
       "icon": "type",
       "h1": "Text Tools",
-      "ldName": "Text Tools"
+      "ldName": "Text Tools",
+      "blurb": "Write, test and transform text and markup."
     }
   ],
   "tools": [
@@ -87,7 +93,7 @@
       "type": "tool",
       "title": "Image Compressor",
       "icon": "image",
-      "desc": "Compress JPEG, PNG and WebP with a quality slider. Batch, before/after, zero upload.",
+      "desc": "Compress JPEG, PNG and WebP to 50 KB, 100 KB or any size, or by quality. Batch, before/after, zero upload.",
       "hubs": [
         "converters"
       ],
@@ -95,7 +101,7 @@
         "converters": "Image Compressor"
       },
       "hubDesc": {
-        "converters": "Compress JPEG, PNG and WebP with a quality slider. Batch, before/after preview, zero upload."
+        "converters": "Compress JPEG, PNG and WebP to 50 KB, 100 KB or any size, or by quality. Batch, before/after preview, zero upload."
       },
       "tags": [
         "image",

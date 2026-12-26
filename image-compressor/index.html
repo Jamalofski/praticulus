@@ -4,23 +4,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#ffffff">
-  <title>Image Compressor — Private, In-Browser | Praticulus</title>
-  <meta name="description" content="Compress JPEG, PNG and WebP images in your browser with a quality slider. Batch multiple files, preview before/after, convert formats. No upload — unlike TinyPNG, nothing leaves your device.">
-  <meta name="keywords" content="image compressor, compress image online, compress jpeg, compress png, webp converter, reduce image size, image compressor privacy, offline image compressor">
+  <title>Image Compressor — Compress to 50 KB, 100 KB or Any Size | Praticulus</title>
+  <meta name="description" content="Compress JPEG, PNG and WebP images to 50 KB, 100 KB or any size you set, or by quality. Several files at once, preview before and after, no upload.">
+  <meta name="keywords" content="image compressor, compress image to 50kb, compress image to 100kb, compress image online, compress jpeg, compress png, webp converter, reduce image size, image compressor privacy, offline image compressor">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://praticulus.com/image-compressor/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Image Compressor — Private, In-Browser | Praticulus">
-  <meta property="og:description" content="Compress JPEG, PNG and WebP images in your browser with a quality slider. Batch, preview before/after, convert formats. No upload — nothing leaves your device.">
+  <meta property="og:title" content="Image Compressor — Compress to 50 KB, 100 KB or Any Size | Praticulus">
+  <meta property="og:description" content="Compress JPEG, PNG and WebP images to 50 KB, 100 KB or any size you set, or by quality. Several files at once, preview before and after, no upload.">
   <meta property="og:url" content="https://praticulus.com/image-compressor/">
   <meta property="og:site_name" content="Praticulus">
   <meta property="og:locale" content="en_US">
   <meta property="og:image" content="https://praticulus.com/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://praticulus.com/og-image.png">
-  <link rel="stylesheet" href="/css/style.css?v=20260923a">
+  <link rel="stylesheet" href="/css/style.css?v=20261226b">
   <script src="/error-reporter.js?v=20261219a"></script>
   <script type="application/ld+json">
   {
@@ -28,7 +28,7 @@
     "@type": "WebApplication",
     "name": "Image Compressor",
     "url": "https://praticulus.com/image-compressor/",
-    "description": "Compress JPEG, PNG and WebP images in your browser with a quality slider. Batch multiple files, preview before/after, convert formats. No upload — nothing leaves your device.",
+    "description": "Compress JPEG, PNG and WebP images to 50 KB, 100 KB or any size you set, or by quality. Several files at once, preview before and after, no upload.",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Any",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -71,7 +71,7 @@
 
   <div class="trust-badge" role="note" aria-label="Privacy notice">
     <span class="trust-badge-dot" aria-hidden="true"></span>
-    <span class="trust-badge-text"><strong>100% client-side</strong>: images are compressed on your device and never uploaded.<a href="/privacy/">Verify</a></span>
+    <span class="trust-badge-text"><strong>100% client-side</strong>: images are compressed on your device and never uploaded.<a href="/network-test/">Verify</a></span>
   </div>
 
   <div class="container-wide">
@@ -88,7 +88,7 @@
     <div class="tool-header">
       <div class="th-badge" aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="/icons.svg?v=20260824a#i-image"></use></svg></div>
       <h1>Image Compressor</h1>
-      <p>Compress JPEG, PNG and WebP images with a quality slider, right in your browser. Batch several files, preview before and after, convert between formats. Nothing is uploaded — unlike services that send your images to a server.</p>
+      <p>Compress JPEG, PNG and WebP images to 50 KB, 100 KB or any size you set, or choose the quality yourself. Several files at once, with a preview before and after. Nothing is uploaded: your images stay on your device.</p>
     </div>
 
     <div class="tool-body">
@@ -99,20 +99,37 @@
           <input type="file" id="file-input" class="d-none" accept="image/*" multiple>
         </div>
         <div class="control-row">
+          <div class="control-pair">
+            <label class="inline-label" for="max-size">Max file size</label>
+            <select id="max-size" class="select-input">
+              <option value="" selected>No limit</option>
+              <option value="20">20 KB</option>
+              <option value="50">50 KB</option>
+              <option value="100">100 KB</option>
+              <option value="200">200 KB</option>
+              <option value="custom">Custom…</option>
+            </select>
+            <span class="control-pair d-none" id="custom-box">
+              <input type="number" id="custom-kb" class="input-md" value="500" min="1" aria-label="Maximum file size in KB">
+              <span class="inline-label" aria-hidden="true">KB</span>
+            </span>
+          </div>
           <div class="range-row">
             <label for="quality" class="inline-label">Quality</label>
             <input type="range" id="quality" min="50" max="100" value="80" step="1">
             <span class="range-val" id="quality-val">80%</span>
           </div>
-          <label class="inline-label" for="format">Output</label>
-          <select id="format" class="select-input">
-            <option value="auto" selected>Keep format</option>
-            <option value="image/jpeg">JPEG</option>
-            <option value="image/webp">WebP</option>
-            <option value="image/png">PNG</option>
-          </select>
+          <div class="control-pair">
+            <label class="inline-label" for="format">Output</label>
+            <select id="format" class="select-input">
+              <option value="auto" selected>Keep format</option>
+              <option value="image/jpeg">JPEG</option>
+              <option value="image/webp">WebP</option>
+              <option value="image/png">PNG</option>
+            </select>
+          </div>
         </div>
-        <p class="status-bar" id="png-note"></p>
+        <p class="status-bar" id="setting-note"></p>
         <div class="status-bar" id="status"></div>
       </div>
 
@@ -126,12 +143,20 @@
       </div>
 
       <div class="card">
+        <h2 class="seo-heading">Compress an image to 50 KB, 100 KB or any size</h2>
+        <div class="seo-text">
+          <p>Upload forms often cap a photo at 20, 50, 100 or 200 KB. Pick the limit and each image gets the best quality that fits under it. Every pixel is kept while the quality stays at 50% or more; past that point the dimensions are reduced instead, because a smaller sharp photo looks better than a large one full of blocks. In our tests, photos brought down to 50 KB in JPEG came out between 800 and 1,500 pixels on the longest side, and about 1.5 times larger in WebP.</p>
+          <p>1 KB is counted as 1,000 bytes, so the result also passes on sites that count 1,024. A file already under the limit is returned untouched, and if a limit cannot be met, the tool says so instead of handing you a file that is too heavy.</p>
+        </div>
+      </div>
+
+      <div class="card">
         <h2 class="seo-heading">Why compress in the browser?</h2>
-        <p class="seo-text">Most online image compressors upload your files to a server, process them, and send them back. For screenshots, ID photos, contracts or product shots, that means your images sit on someone else's machine. This tool uses the browser's <code>Canvas</code> API: the image is decoded, re-encoded at your chosen quality, and handed straight back. No upload, no account, no queue. If the image is headed for a CSS rule or an email template, the <a href="/base64/">Base64 encoder</a> turns the compressed file into a data URI on the same no-upload path.</p>
+        <p class="seo-text">Most online image compressors upload your files to a server, process them, and send them back. For screenshots, ID photos, contracts or product shots, that means your images sit on someone else's machine. This tool uses the browser's <code>Canvas</code> API: the image is decoded, re-encoded at the size or quality you chose, and handed straight back. No upload, no account, no queue. If the image is headed for a CSS rule or an email template, the <a href="/base64/">Base64 encoder</a> turns the compressed file into a data URI on the same no-upload path.</p>
         <h3 class="seo-subheading">JPEG, WebP and PNG</h3>
         <ul class="seo-text">
-          <li><strong>JPEG / WebP:</strong> lossy: the quality slider trades visual fidelity for size, and WebP is usually smaller than JPEG at the same quality.</li>
-          <li><strong>PNG:</strong> lossless, so the quality slider has little effect. To shrink a PNG photo significantly, convert it to JPEG or WebP using the Output selector.</li>
+          <li><strong>JPEG / WebP:</strong> lossy: the quality slider trades visual fidelity for size. WebP is usually smaller than JPEG at the same quality, so it keeps more pixels under the same limit.</li>
+          <li><strong>PNG:</strong> lossless, so the quality slider has no effect and a size limit can only be met by shrinking the dimensions. To shrink a PNG photo significantly, convert it to JPEG or WebP using the Output selector.</li>
         </ul>
       </div>
     </div>
@@ -154,11 +179,11 @@
   <footer class="footer">
     <div class="container-wide">
       <p>&copy; 2026 <a href="https://irisdigital.tech/" target="_blank" rel="noopener">Iris Digital</a> &mdash; <a href="/legal/">Legal Notice</a> &middot; <a href="/privacy/">Privacy Policy</a> &middot; <a href="/about/">About</a> &middot; <a href="https://github.com/jamalofski/praticulus" target="_blank" rel="noopener">GitHub</a></p>
-      <p class="footer-meta">No tracking &middot; No ads on tool pages &middot; <a href="/privacy/">Affiliate disclosure</a></p>
+      <p class="footer-meta">No tracking &middot; No ads on tool pages</p>
     </div>
   </footer>
 
   <script src="/js/common.js?v=20260824a"></script>
-  <script src="/js/tools/image-compressor.js?v=20260824a"></script>
+  <script src="/js/tools/image-compressor.js?v=20261226a"></script>
 </body>
 </html>

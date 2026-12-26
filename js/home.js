@@ -2,7 +2,7 @@
   'use strict';
   var TOOLS = [
     { s: 'qr-generator', n: 'QR Code Generator', i: 'qr', d: 'Make QR codes for URLs, Wi-Fi, and vCards. Export PNG or SVG, nothing uploaded.' },
-    { s: 'image-compressor', n: 'Image Compressor', i: 'image', d: 'Compress JPEG, PNG and WebP with a quality slider. Batch, before/after, zero upload.' },
+    { s: 'image-compressor', n: 'Image Compressor', i: 'image', d: 'Compress JPEG, PNG and WebP to 50 KB, 100 KB or any size, or by quality. Batch, before/after, zero upload.' },
     { s: 'cron-parser', n: 'Cron Expression Parser', i: 'timer', d: 'Explain any cron expression in plain English and preview the next 5 run times.' },
     { s: 'lorem-ipsum', n: 'Lorem Ipsum Generator', i: 'paragraph', d: 'Generate placeholder text in paragraphs, sentences, or words.' },
     { s: 'timestamp-converter', n: 'Unix Timestamp Converter', i: 'clock', d: 'Convert Unix epoch to date and back. Seconds or milliseconds, ISO 8601, UTC and any timezone.' },
