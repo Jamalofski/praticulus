@@ -44,7 +44,8 @@
     for (var j = 1; j <= 5; j++) steps.push(ColorUtils.blendColors(rgb, BLACK, j / 5));
     steps.forEach(function(c) {
       var hex = ColorUtils.rgbToHex(c.r, c.g, c.b);
-      var el = document.createElement('div');
+      var el = document.createElement('button');
+      el.type = 'button';
       el.className = 'shade-swatch';
       el.style.background = hex;
       el.title = hex;
@@ -52,6 +53,8 @@
         hexInput.value = hex;
         pickerInput.value = hex;
         update(hex);
+        // La bande est redessinee autour de la teinte choisie, au milieu : le clavier la suit.
+        shadesStrip.children[5].focus();
       });
       shadesStrip.appendChild(el);
     });
@@ -113,6 +116,12 @@
   document.getElementById('copy-hex').addEventListener('click', function () { copyToClipboard(hexInput.value); });
   document.querySelectorAll('.clickable-result').forEach(function (el) {
     el.addEventListener('click', function () { copyToClipboard(this.textContent); });
+    el.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        copyToClipboard(this.textContent);
+      }
+    });
   });
 
   update('#6c5ce7');

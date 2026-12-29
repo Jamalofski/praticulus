@@ -161,6 +161,12 @@
 
   document.querySelectorAll('.clickable-result').forEach(function (el) {
     el.addEventListener('click', function () { copyToClipboard(this.textContent); });
+    el.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        copyToClipboard(this.textContent);
+      }
+    });
   });
 
   updateFromRgb(ColorUtils.hexToRgb('#6c5ce7'));

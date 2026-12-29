@@ -20,7 +20,7 @@
   <meta property="og:image" content="https://praticulus.com/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://praticulus.com/og-image.png">
-  <link rel="stylesheet" href="/css/style.css?v=20261226c">
+  <link rel="stylesheet" href="/css/style.css?v=20261229a">
   <script src="/error-reporter.js?v=20261219a"></script>
   <script type="application/ld+json">
   {
@@ -107,7 +107,7 @@
           <label class="checkbox-inline"><input type="checkbox" id="passphrase-mode"> Passphrase mode</label>
         </div>
         <div id="password-options">
-          <label>Length: <span id="len-display">16</span></label>
+          <label for="length">Length: <span id="len-display">16</span></label>
           <input type="range" id="length" min="4" max="128" value="16" class="range-input">
           <div class="checkbox-grid">
             <label class="checkbox-label"><input type="checkbox" id="upper" checked> Uppercase (A-Z)</label>
@@ -118,14 +118,14 @@
           </div>
         </div>
         <div id="passphrase-options" class="d-none">
-          <label>Words: <span id="word-count-display">4</span></label>
+          <label for="word-count">Words: <span id="word-count-display">4</span></label>
           <input type="range" id="word-count" min="2" max="10" value="4" class="range-input">
           <label class="mt-1">Separator</label>
-          <div class="flex gap-1 items-center flex-wrap">
-            <button class="btn btn-sm btn-secondary sep-btn active" data-sep="-">dash</button>
-            <button class="btn btn-sm btn-secondary sep-btn" data-sep=" ">space</button>
-            <button class="btn btn-sm btn-secondary sep-btn" data-sep=".">dot</button>
-            <input type="text" id="custom-sep" class="input-sm" placeholder="custom" maxlength="3">
+          <div class="flex gap-1 items-center flex-wrap" role="group" aria-label="Separator">
+            <button class="btn btn-sm btn-secondary sep-btn active" data-sep="-" aria-pressed="true">dash</button>
+            <button class="btn btn-sm btn-secondary sep-btn" data-sep=" " aria-pressed="false">space</button>
+            <button class="btn btn-sm btn-secondary sep-btn" data-sep="." aria-pressed="false">dot</button>
+            <input type="text" id="custom-sep" aria-label="Custom separator" class="input-sm" placeholder="custom" maxlength="3">
           </div>
         </div>
       </div>
@@ -134,13 +134,13 @@
       </div>
 
       <div class="card">
-        <label>Bulk Generate</label>
+        <label for="bulk-count">Bulk Generate</label>
         <div class="flex gap-1 items-center mb-2">
           <input type="number" id="bulk-count" value="5" min="1" max="100" class="input-sm">
           <button class="btn btn-primary" id="btn-bulk-generate">Generate</button>
           <button class="btn btn-secondary" id="btn-bulk-copy">Copy All</button>
         </div>
-        <textarea id="bulk-output" readonly class="textarea-short" placeholder="Bulk passwords will appear here..."></textarea>
+        <textarea id="bulk-output" aria-label="Generated passwords" readonly class="textarea-short" placeholder="Bulk passwords will appear here..."></textarea>
       </div>
 
       <div class="card">
@@ -178,6 +178,6 @@
 
   <script src="/js/wordlist.js?v=20260824a"></script>
   <script src="/js/common.js?v=20260824a"></script>
-  <script src="/js/tools/password-generator.js?v=20260824a"></script>
+  <script src="/js/tools/password-generator.js?v=20261229a"></script>
 </body>
 </html>

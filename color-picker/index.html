@@ -19,7 +19,7 @@
   <meta property="og:image" content="https://praticulus.com/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://praticulus.com/og-image.png">
-  <link rel="stylesheet" href="/css/style.css?v=20261226c">
+  <link rel="stylesheet" href="/css/style.css?v=20261229a">
   <script src="/error-reporter.js?v=20261219a"></script>
   <script type="application/ld+json">
   {
@@ -114,27 +114,27 @@
           </button>
         </div>
 
-        <div class="color-swatch" id="preview-swatch" aria-label="Color preview"></div>
+        <div class="color-swatch" id="preview-swatch" role="img" aria-label="Color preview"></div>
 
         <div class="flex-row" aria-live="polite" id="color-values">
           <div>
             <label>RGB</label>
-            <div class="result-box clickable-result" id="val-rgb" title="Click to copy">rgb(108, 92, 231)</div>
+            <div class="result-box clickable-result" id="val-rgb" role="button" tabindex="0" title="Click to copy">rgb(108, 92, 231)</div>
           </div>
           <div>
             <label>HSL</label>
-            <div class="result-box clickable-result" id="val-hsl" title="Click to copy">hsl(247, 75%, 63%)</div>
+            <div class="result-box clickable-result" id="val-hsl" role="button" tabindex="0" title="Click to copy">hsl(247, 75%, 63%)</div>
           </div>
           <div>
             <label>CMYK</label>
-            <div class="result-box clickable-result" id="val-cmyk" title="Click to copy">cmyk(53%, 60%, 0%, 9%)</div>
+            <div class="result-box clickable-result" id="val-cmyk" role="button" tabindex="0" title="Click to copy">cmyk(53%, 60%, 0%, 9%)</div>
           </div>
         </div>
       </div>
 
       <div class="card">
         <label>Shades &amp; Tints</label>
-        <div class="shades-strip" id="shades-strip"></div>
+        <div class="shades-strip" id="shades-strip" role="group" aria-label="Shades and tints"></div>
       </div>
 
       <div class="card contrast-section">
@@ -183,6 +183,6 @@
 
   <script src="/js/color-utils.js?v=20260824a"></script>
   <script src="/js/common.js?v=20260824a"></script>
-  <script src="/js/tools/color-picker.js?v=20260824a"></script>
+  <script src="/js/tools/color-picker.js?v=20261229a"></script>
 </body>
 </html>

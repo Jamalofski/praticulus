@@ -107,17 +107,24 @@
     generate();
   });
 
+  // btn null : un separateur libre est saisi, aucun des trois boutons n'est retenu.
+  function markSeparator(btn) {
+    document.querySelectorAll('.sep-btn').forEach(function(b) {
+      b.classList.toggle('active', b === btn);
+      b.setAttribute('aria-pressed', String(b === btn));
+    });
+  }
+
   document.querySelectorAll('.sep-btn').forEach(function(btn) {
     btn.addEventListener('click', function() {
-      document.querySelectorAll('.sep-btn').forEach(function(b) { b.classList.remove('active'); });
-      btn.classList.add('active');
+      markSeparator(btn);
       separator = btn.getAttribute('data-sep');
       $('#custom-sep').value = '';
       generate();
     });
   });
   $('#custom-sep').addEventListener('input', function() {
-    if (this.value) { separator = this.value; document.querySelectorAll('.sep-btn').forEach(function(b) { b.classList.remove('active'); }); generate(); }
+    if (this.value) { separator = this.value; markSeparator(null); generate(); }
   });
   $('#word-count').addEventListener('input', function() { updateWordCount(); generate(); });
 

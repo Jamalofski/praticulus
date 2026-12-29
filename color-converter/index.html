@@ -20,7 +20,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://praticulus.com/og-image.png">
   <meta property="og:locale" content="en_US">
-  <link rel="stylesheet" href="/css/style.css?v=20261226c">
+  <link rel="stylesheet" href="/css/style.css?v=20261229a">
   <script src="/error-reporter.js?v=20261219a"></script>
   <script type="application/ld+json">
   {
@@ -103,11 +103,11 @@
           </div>
         </div>
 
-        <div class="color-swatch" id="conv-swatch" aria-label="Color preview"></div>
+        <div class="color-swatch" id="conv-swatch" role="img" aria-label="Color preview"></div>
 
         <div class="converter-alpha-row">
           <label><input type="checkbox" id="conv-alpha-toggle"> Include alpha</label>
-          <input type="range" id="conv-alpha-slider" class="converter-alpha-slider" min="0" max="100" value="100" disabled>
+          <input type="range" id="conv-alpha-slider" aria-label="Alpha (%)" class="converter-alpha-slider" min="0" max="100" value="100" disabled>
           <span class="converter-alpha-value" id="conv-alpha-value">100%</span>
         </div>
 
@@ -115,27 +115,27 @@
           <div class="flex-row mb-2">
             <div>
               <label>HEX</label>
-              <div class="result-box clickable-result" id="conv-hex" title="Click to copy">#6c5ce7</div>
+              <div class="result-box clickable-result" id="conv-hex" role="button" tabindex="0" title="Click to copy">#6c5ce7</div>
             </div>
             <div>
               <label>RGB</label>
-              <div class="result-box clickable-result" id="conv-rgb" title="Click to copy">rgb(108, 92, 231)</div>
+              <div class="result-box clickable-result" id="conv-rgb" role="button" tabindex="0" title="Click to copy">rgb(108, 92, 231)</div>
             </div>
           </div>
           <div class="flex-row mb-2">
             <div>
               <label>HSL</label>
-              <div class="result-box clickable-result" id="conv-hsl" title="Click to copy">hsl(247, 75%, 63%)</div>
+              <div class="result-box clickable-result" id="conv-hsl" role="button" tabindex="0" title="Click to copy">hsl(247, 75%, 63%)</div>
             </div>
             <div>
               <label>CMYK</label>
-              <div class="result-box clickable-result" id="conv-cmyk" title="Click to copy">cmyk(53%, 60%, 0%, 9%)</div>
+              <div class="result-box clickable-result" id="conv-cmyk" role="button" tabindex="0" title="Click to copy">cmyk(53%, 60%, 0%, 9%)</div>
             </div>
           </div>
           <div class="flex-row">
             <div>
               <label>HWB</label>
-              <div class="result-box clickable-result" id="conv-hwb" title="Click to copy">hwb(247 36% 9%)</div>
+              <div class="result-box clickable-result" id="conv-hwb" role="button" tabindex="0" title="Click to copy">hwb(247 36% 9%)</div>
             </div>
           </div>
         </div>
@@ -173,6 +173,6 @@
 
   <script src="/js/color-utils.js?v=20260824a"></script>
   <script src="/js/common.js?v=20260824a"></script>
-  <script src="/js/tools/color-converter.js?v=20260824a"></script>
+  <script src="/js/tools/color-converter.js?v=20261229a"></script>
 </body>
 </html>

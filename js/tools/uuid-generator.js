@@ -141,6 +141,7 @@
       versionBtns.forEach(function(b) {
         b.classList.remove('active', 'btn-primary');
         b.classList.add('btn-secondary');
+        b.setAttribute('aria-pressed', String(b === btn));
       });
       btn.classList.add('active', 'btn-primary');
       btn.classList.remove('btn-secondary');

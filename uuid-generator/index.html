@@ -20,7 +20,7 @@
   <meta property="og:image" content="https://praticulus.com/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://praticulus.com/og-image.png">
-  <link rel="stylesheet" href="/css/style.css?v=20261226c">
+  <link rel="stylesheet" href="/css/style.css?v=20261229a">
   <script src="/error-reporter.js?v=20261219a"></script>
   <script type="application/ld+json">
   {
@@ -93,10 +93,10 @@
     <div class="tool-body">
       <div class="card">
         <label>Version</label>
-        <div class="btn-group">
-          <button class="btn btn-primary uuid-version-btn active" data-version="4">v4 (Random)</button>
-          <button class="btn btn-secondary uuid-version-btn" data-version="1">v1 (Timestamp)</button>
-          <button class="btn btn-secondary uuid-version-btn" data-version="7">v7 (Sortable)</button>
+        <div class="btn-group" role="group" aria-label="UUID version">
+          <button class="btn btn-primary uuid-version-btn active" data-version="4" aria-pressed="true">v4 (Random)</button>
+          <button class="btn btn-secondary uuid-version-btn" data-version="1" aria-pressed="false">v1 (Timestamp)</button>
+          <button class="btn btn-secondary uuid-version-btn" data-version="7" aria-pressed="false">v7 (Sortable)</button>
         </div>
         <label class="mt-2">Format Options</label>
         <div class="checkbox-grid">
@@ -117,14 +117,14 @@
       </div>
 
       <div class="card">
-        <label>Bulk Generate</label>
+        <label for="bulk-count">Bulk Generate</label>
         <div class="flex gap-1 items-center mb-2">
           <input type="number" id="bulk-count" value="10" min="1" max="1000" class="input-md">
           <button class="btn btn-primary" id="btn-bulk-generate">Generate</button>
           <button class="btn btn-secondary" id="btn-bulk-copy">Copy All</button>
           <button class="btn btn-secondary" id="btn-bulk-download">Download</button>
         </div>
-        <textarea id="bulk-output" readonly class="textarea-tall" placeholder="Bulk UUIDs will appear here..."></textarea>
+        <textarea id="bulk-output" aria-label="Generated UUIDs" readonly class="textarea-tall" placeholder="Bulk UUIDs will appear here..."></textarea>
       </div>
 
       <div class="card">
@@ -168,6 +168,6 @@
        qu'un moteur sans BigInt n'emporte pas v4, v7 et la validation dans son
        erreur de parsing — sans ça, toute la page tombait. Cf. STANDARDS.md. -->
   <script src="/js/tools/uuid-generator-bigint.js?v=20261013b"></script>
-  <script src="/js/tools/uuid-generator.js?v=20261013b"></script>
+  <script src="/js/tools/uuid-generator.js?v=20261229a"></script>
 </body>
 </html>

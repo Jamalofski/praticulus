@@ -39,11 +39,13 @@
     stops.forEach(function (stop, idx) {
       var row = document.createElement('div');
       row.className = 'grad-stop-row';
+      var name = 'Stop ' + (idx + 1);
 
       var colorInput = document.createElement('input');
       colorInput.type = 'color';
       colorInput.value = stop.color;
       colorInput.setAttribute('data-idx', idx);
+      colorInput.setAttribute('aria-label', name + ' color');
       colorInput.addEventListener('input', function () {
         stops[idx].color = this.value;
         var textSib = this.nextElementSibling;
@@ -55,6 +57,7 @@
       textInput.type = 'text';
       textInput.value = stop.color;
       textInput.placeholder = '#hex, rgb(), hsl()';
+      textInput.setAttribute('aria-label', name + ' color value');
       if (!HAS_COLOR_UTILS) {
         textInput.disabled = true;
         textInput.title = 'Color parsing is unavailable — use the picker.';
@@ -74,6 +77,7 @@
       posRange.min = '0';
       posRange.max = '100';
       posRange.value = stop.position;
+      posRange.setAttribute('aria-label', name + ' position (%)');
       var posVal = document.createElement('span');
       posVal.className = 'grad-stop-position-val';
       posVal.textContent = stop.position + '%';
@@ -93,10 +97,13 @@
         removeBtn.className = 'grad-stop-remove';
         removeBtn.textContent = '\u00D7';
         removeBtn.title = 'Remove stop';
+        removeBtn.setAttribute('aria-label', 'Remove stop ' + (idx + 1));
         removeBtn.addEventListener('click', function () {
           stops.splice(idx, 1);
           renderStops();
           update();
+          // Le bouton active vient d'etre retire : sans cela, le clavier repart du haut de page.
+          document.getElementById('grad-add-stop').focus();
         });
         row.appendChild(removeBtn);
       }
@@ -131,7 +138,8 @@
 
   function renderPresets() {
     PRESETS.forEach(function (preset) {
-      var item = document.createElement('div');
+      var item = document.createElement('button');
+      item.type = 'button';
       item.className = 'grad-preset-item';
       var gradCss = preset.stops.map(function (s) {
         return s.color + ' ' + s.position + '%';
